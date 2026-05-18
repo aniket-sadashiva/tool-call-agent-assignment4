@@ -1,0 +1,222 @@
+self_email: user@example.com
+app_name: gmail
+data:
+- to: user@example.com
+  from: sarah.johnson@company.com
+  subject: Team Meeting Tomorrow at 2 PM
+  body: 'Hi everyone,
+
+
+    Just a reminder that we have our weekly team meeting tomorrow at 2 PM in Conference
+    Room B. Please come prepared with updates on your current projects.
+
+
+    Agenda:
+
+    - Q4 Project Status
+
+    - Budget Review
+
+    - Upcoming Deadlines
+
+
+    See you there!
+
+
+    Best,
+
+    Sarah'
+  labels:
+  - INBOX
+  - UNREAD
+  cc: ''
+  timestep: '2026-02-01T09:00:00.000Z'
+- to: user@example.com
+  from: mom@family.com
+  subject: 'Re: Weekend Plans'
+  body: 'Hi sweetie,
+
+
+    Just confirming - we''re still on for dinner this Saturday at 6 PM? Let me know
+    if anything changes.
+
+
+    Love,
+
+    Mom'
+  labels:
+  - INBOX
+  cc: ''
+  timestep: '2026-02-02T14:30:00.000Z'
+- to: user@example.com
+  from: billing@netflix.com
+  subject: Your Netflix subscription renewal
+  body: 'Your Netflix subscription has been renewed successfully.
+
+
+    Amount charged: $15.99
+
+    Payment method: •••• 1234
+
+    Next billing date: March 1, 2026
+
+
+    Thank you for being a member!'
+  labels:
+  - INBOX
+  - UNREAD
+  cc: ''
+  timestep: '2026-02-03T00:05:00.000Z'
+- to: user@example.com
+  from: alex.martinez@startup.io
+  subject: Project Proposal - Urgent Review Needed
+  body: 'Hi,
+
+
+    I''ve attached the project proposal for your review. We need your feedback by
+    end of day Friday. This is a high-priority item.
+
+
+    Key points:
+
+    - Budget: $50,000
+
+    - Timeline: 3 months
+
+    - Team size: 5 people
+
+
+    Please let me know if you have any questions.
+
+
+    Best regards,
+
+    Alex Martinez
+
+    Project Manager'
+  labels:
+  - INBOX
+  - UNREAD
+  - IMPORTANT
+  - STARRED
+  cc: ''
+  timestep: '2026-02-04T11:00:00.000Z'
+- to: user@example.com
+  from: newsletter@techweekly.com
+  subject: Tech Weekly - AI Breakthroughs & Startup News
+  body: 'This week in tech:
+
+
+    1. Major AI breakthrough in language models
+
+    2. Top 10 startups to watch in 2026
+
+    3. New programming frameworks released
+
+    4. Industry insights from tech leaders
+
+
+    Read the full newsletter: https://techweekly.com/issue-123
+
+
+    Unsubscribe | Manage preferences'
+  labels:
+  - INBOX
+  cc: ''
+  timestep: '2026-02-05T08:00:00.000Z'
+- to: user@example.com
+  from: support@banking.com
+  subject: 'Security Alert: New Login Detected'
+  body: 'We detected a new login to your account from a new device.
+
+
+    Location: San Francisco, CA
+
+    Time: February 2, 2026 10:23 AM
+
+    Device: Chrome on Windows
+
+
+    If this was you, no action is needed. If not, please secure your account immediately.
+
+
+    Secure Account: https://banking.com/secure'
+  labels:
+  - INBOX
+  - UNREAD
+  - IMPORTANT
+  cc: ''
+  timestep: '2026-02-06T10:23:00.000Z'
+- to: user@example.com
+  from: mike.chen@colleague.com
+  subject: 'Re: Re: Coffee Chat?'
+  body: 'Sounds great! How about next Tuesday at 3 PM? The usual place?
+
+
+    Let me know!
+
+
+    Mike'
+  labels:
+  - INBOX
+  cc: ''
+  timestep: '2026-02-07T16:45:00.000Z'
+- to: user@example.com
+  from: deals@shopping.com
+  subject: 'Flash Sale: 50% Off Everything - Ends Tonight!'
+  body: 'Don''t miss out! Our flash sale ends tonight at midnight.
+
+
+    Use code: FLASH50
+
+
+    Shop now: https://shopping.com/sale
+
+
+    Valid on all items. Free shipping on orders over $50.'
+  labels:
+  - INBOX
+  - UNREAD
+  cc: ''
+  timestep: '2026-02-08T12:00:00.000Z'
+- to: user@example.com
+  from: hr@company.com
+  subject: Benefits Enrollment Reminder
+  body: 'This is a friendly reminder that open enrollment for health benefits closes
+    on February 15, 2026.
+
+
+    Please review your options and make your selections by the deadline.
+
+
+    Access the enrollment portal: https://hr.company.com/benefits
+
+
+    Questions? Contact HR at hr@company.com or ext. 1234.'
+  labels:
+  - INBOX
+  - UNREAD
+  cc: ''
+  timestep: '2026-02-09T09:30:00.000Z'
+- to: user@example.com
+  from: jessica.taylor@client.com
+  subject: Thank you for the presentation!
+  body: 'Hi,
+
+
+    I wanted to reach out and thank you for the excellent presentation yesterday.
+    Your insights were very helpful and we''re excited to move forward with the project.
+
+
+    I''ll send over the next steps by end of week.
+
+
+    Best,
+
+    Jessica Taylor
+
+    Client Relations Manager'
+  labels:
+  - INBOX
+  cc: ''
+  timestep: '2026-02-10T17:00:00.000Z'

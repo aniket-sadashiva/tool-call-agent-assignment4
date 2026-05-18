@@ -1,0 +1,71 @@
+self_user_id: U00000001
+self_user_name: user
+app_name: slack
+data:
+  channels:
+  - name: general
+    is_private: false
+    members:
+    - U00000001
+  - name: random
+    is_private: false
+    members:
+    - U00000001
+  - name: engineering
+    is_private: false
+    members:
+    - U00000001
+    - U00000002
+  - name: announcements
+    is_private: false
+    members:
+    - U00000001
+    - U00000002
+    - U00000003
+  users:
+  - id: U00000001
+    name: user
+    real_name: Test User
+  - id: U00000002
+    name: alice
+    real_name: Alice Smith
+  - id: U00000003
+    name: bob
+    real_name: Bob Jones
+  - id: U00000004
+    name: charlie
+    real_name: Charlie Brown
+    is_bot: false
+  messages:
+  - channel: general
+    text: Hello everyone! Welcome to the workspace.
+    user: U00000001
+    timestep: '2026-02-01T09:00:00'
+  - channel: general
+    text: Thanks! Happy to be here.
+    user: U00000002
+    timestep: '2026-02-01T09:05:00'
+  - channel: general
+    text: 'Reminder: Team standup at 10 AM tomorrow.'
+    user: U00000001
+    timestep: '2026-02-01T09:10:00'
+  - channel: random
+    text: 'Fun fact: Slack was founded in 2013.'
+    user: U00000001
+    timestep: '2026-02-01T10:00:00'
+  - channel: random
+    text: That's the year I joined the company!
+    user: U00000003
+    timestep: '2026-02-01T10:02:00'
+  - channel: engineering
+    text: 'PR #234 is ready for review.'
+    user: U00000002
+    timestep: '2026-02-01T11:00:00'
+  - channel: engineering
+    text: I'll take a look this afternoon.
+    user: U00000001
+    timestep: '2026-02-01T11:15:00'
+  - channel: announcements
+    text: Office will be closed next Monday for the holiday.
+    user: U00000001
+    timestep: '2026-02-01T12:00:00'

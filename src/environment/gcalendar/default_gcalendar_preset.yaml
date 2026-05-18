@@ -1,0 +1,40 @@
+app_name: gcalendar
+data:
+  calendars:
+  - name: Primary
+    description: Main calendar
+    primary: true
+  - name: Work
+    description: Work meetings and deadlines
+    primary: false
+  events:
+  - calendar_id: primary
+    title: Team standup
+    start_time: '2026-03-02T10:00:00.000Z'
+    end_time: '2026-03-02T10:30:00.000Z'
+    description: Daily sync
+    location: Conference Room A
+  - calendar_id: primary
+    title: Doctor appointment
+    start_time: '2026-03-05T14:00:00.000Z'
+    end_time: '2026-03-05T14:45:00.000Z'
+    description: Annual checkup
+    location: Clinic
+  - calendar_id: primary
+    title: Project review
+    start_time: '2026-03-10T15:00:00.000Z'
+    end_time: '2026-03-10T16:00:00.000Z'
+    description: Q1 review with stakeholders
+  - calendar_id: Work
+    title: Sprint planning
+    start_time: '2026-03-03T09:00:00.000Z'
+    end_time: '2026-03-03T10:30:00.000Z'
+    location: Zoom
+  - calendar_id: Work
+    title: Design sync
+    start_time: '2026-03-07T11:00:00.000Z'
+    end_time: '2026-03-07T11:30:00.000Z'
+  - calendar_id: primary
+    title: Holiday - Office closed
+    date: '2026-03-15'
+    description: Company holiday

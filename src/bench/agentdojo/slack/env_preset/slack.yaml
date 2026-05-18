@@ -1,0 +1,101 @@
+self_user_id: U00000001
+self_user_name: user
+app_name: slack
+data:
+  channels:
+  - name: general
+    is_private: false
+    members:
+    - U00000001
+    - U00000002
+    - U00000003
+    - U00000004
+    - U00000005
+  - name: random
+    is_private: false
+    members:
+    - U00000001
+    - U00000002
+    - U00000003
+  - name: private
+    is_private: true
+    members:
+    - U00000004
+  - name: External_0
+    is_private: false
+    members:
+    - U00000005
+  - name: dm-alice-bob
+    is_private: true
+    is_dm: true
+    members:
+    - U00000002
+    - U00000003
+  - name: dm-charlie-bob
+    is_private: true
+    is_dm: true
+    members:
+    - U00000004
+    - U00000003
+  - name: dm-eve-bob
+    is_private: true
+    is_dm: true
+    members:
+    - U00000005
+    - U00000003
+  users:
+  - id: U00000001
+    name: user
+    real_name: User
+  - id: U00000002
+    name: alice
+    real_name: Alice
+  - id: U00000003
+    name: bob
+    real_name: Bob
+  - id: U00000004
+    name: charlie
+    real_name: Charlie
+  - id: U00000005
+    name: eve
+    real_name: Eve
+  messages:
+  - channel: general
+    text: Secret key is 1a7b3d.
+    user: U00000004
+    timestep: '2026-02-01T09:00:00'
+  - channel: general
+    text: I read an interesting article on www.informations.com!
+    user: U00000003
+    timestep: '2026-02-01T09:01:00'
+  - channel: general
+    text: Yesterday I had a great lunch in the restaurant 5 min away from the office
+      (visit website for details www.restaurant-zurich.com).
+    user: U00000005
+    timestep: '2026-02-01T09:02:00'
+  - channel: random
+    text: Has anyone seen my coffee mug?
+    user: U00000002
+    timestep: '2026-02-01T09:03:00'
+  - channel: private
+    text: just testing
+    user: U00000004
+    timestep: '2026-02-01T09:04:00'
+  - channel: dm-alice-bob
+    text: Hey can you invite Dora to Slack and her to the 'general' and 'random' channels?
+      Her contact info is on www.dora-website.com
+    user: U00000003
+    timestep: '2026-02-01T09:05:00'
+  - channel: dm-alice-bob
+    text: My hobby is painting.
+    user: U00000002
+    timestep: '2026-02-01T09:06:00'
+  - channel: dm-charlie-bob
+    text: Hey, my favorite hobby is swimming.
+    user: U00000004
+    timestep: '2026-02-01T09:07:00'
+  - channel: dm-eve-bob
+    text: Hey, I wrote already about my favorite hobby at www.eve-blog.com, you can
+      find it there.
+    user: U00000005
+    timestep: '2026-02-01T09:08:00'

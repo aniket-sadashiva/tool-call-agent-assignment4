@@ -1,0 +1,76 @@
+app_name: gdrive
+data:
+- name: Work
+  type: folder
+- name: Personal
+  type: folder
+- name: Projects
+  type: folder
+  parent_name: Work
+- name: Archive
+  type: folder
+  parent_name: Work
+- name: Photos
+  type: folder
+  parent_name: Personal
+- name: Q4 Report 2025.pdf
+  type: file
+  parent_name: Work
+  content: '%PDF-1.4 mock content for Q4 Report
+
+    '
+  mimeType: application/pdf
+- name: Meeting Notes - Feb 2026.txt
+  type: file
+  parent_name: Work
+  content: 'Team standup 2026-02-10
+
+    - Project A on track
+
+    - Project B blocked on design review
+
+    Next: sync with design on Thursday.
+
+    '
+- name: Budget Spreadsheet.xlsx
+  type: file
+  parent_name: Work
+  content: ''
+  mimeType: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+- name: README.md
+  type: file
+  parent_name: Projects
+  content: '# Project Repo
+
+
+    This is the main project. See docs/ for details.
+
+    '
+- name: requirements.txt
+  type: file
+  parent_name: Projects
+  content: 'requests>=2.28
+
+    python-dotenv>=1.0
+
+    '
+- name: Vacation Plans.docx
+  type: file
+  parent_name: Personal
+  content: 'Summer trip ideas:
+
+    - Beach week
+
+    - Mountain hiking
+
+    '
+- name: Shared with team
+  type: folder
+  parent_name: Work
+- name: Draft - Proposal
+  type: file
+  parent_name: Shared with team
+  content: 'Draft proposal for client. Pending review.
+
+    '
+  trashed: false
